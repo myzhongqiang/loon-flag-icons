@@ -1,0 +1,1 @@
+{"dependencies":{"@resvg/resvg-js":"2.6.2","cldr-localenames-full":"47.0.0","flag-icons":"7.5.0"},"description":"Rounded-square country flag icons for Loon (iOS)","name":"loon-flag-icons","private":true,"scripts":{"build":"node build.mjs && python3 optimize.py && python3 preview.py"},"type":"module","version":"1.0.0"}

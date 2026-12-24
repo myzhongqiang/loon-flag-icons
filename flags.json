@@ -1,0 +1,1094 @@
+{
+  "name": "国旗 Flags",
+  "description": "Rounded-square country flag icons for Loon, 272 flags",
+  "icons": [
+    {
+      "name": "中国 CN China",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CN.png"
+    },
+    {
+      "name": "香港 HK Hong Kong",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/HK.png"
+    },
+    {
+      "name": "澳门 MO Macau",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MO.png"
+    },
+    {
+      "name": "台湾 TW Taiwan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TW.png"
+    },
+    {
+      "name": "日本 JP Japan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/JP.png"
+    },
+    {
+      "name": "韩国 KR South Korea",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/KR.png"
+    },
+    {
+      "name": "新加坡 SG Singapore",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SG.png"
+    },
+    {
+      "name": "美国 US United States of America",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/US.png"
+    },
+    {
+      "name": "英国 GB United Kingdom",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GB.png"
+    },
+    {
+      "name": "英国 UK United Kingdom",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/UK.png"
+    },
+    {
+      "name": "德国 DE Germany",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/DE.png"
+    },
+    {
+      "name": "法国 FR France",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/FR.png"
+    },
+    {
+      "name": "加拿大 CA Canada",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CA.png"
+    },
+    {
+      "name": "澳大利亚 AU Australia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AU.png"
+    },
+    {
+      "name": "俄罗斯 RU Russia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/RU.png"
+    },
+    {
+      "name": "荷兰 NL Netherlands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/NL.png"
+    },
+    {
+      "name": "瑞士 CH Switzerland",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CH.png"
+    },
+    {
+      "name": "瑞典 SE Sweden",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SE.png"
+    },
+    {
+      "name": "挪威 NO Norway",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/NO.png"
+    },
+    {
+      "name": "芬兰 FI Finland",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/FI.png"
+    },
+    {
+      "name": "丹麦 DK Denmark",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/DK.png"
+    },
+    {
+      "name": "爱尔兰 IE Ireland",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/IE.png"
+    },
+    {
+      "name": "意大利 IT Italy",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/IT.png"
+    },
+    {
+      "name": "西班牙 ES Spain",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ES.png"
+    },
+    {
+      "name": "葡萄牙 PT Portugal",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PT.png"
+    },
+    {
+      "name": "波兰 PL Poland",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PL.png"
+    },
+    {
+      "name": "土耳其 TR Türkiye",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TR.png"
+    },
+    {
+      "name": "阿拉伯联合酋长国 AE United Arab Emirates",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AE.png"
+    },
+    {
+      "name": "印度 IN India",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/IN.png"
+    },
+    {
+      "name": "印度尼西亚 ID Indonesia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ID.png"
+    },
+    {
+      "name": "马来西亚 MY Malaysia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MY.png"
+    },
+    {
+      "name": "泰国 TH Thailand",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TH.png"
+    },
+    {
+      "name": "越南 VN Vietnam",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/VN.png"
+    },
+    {
+      "name": "菲律宾 PH Philippines",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PH.png"
+    },
+    {
+      "name": "新西兰 NZ New Zealand",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/NZ.png"
+    },
+    {
+      "name": "巴西 BR Brazil",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BR.png"
+    },
+    {
+      "name": "墨西哥 MX Mexico",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MX.png"
+    },
+    {
+      "name": "阿根廷 AR Argentina",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AR.png"
+    },
+    {
+      "name": "南非 ZA South Africa",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ZA.png"
+    },
+    {
+      "name": "埃及 EG Egypt",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/EG.png"
+    },
+    {
+      "name": "尼日利亚 NG Nigeria",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/NG.png"
+    },
+    {
+      "name": "肯尼亚 KE Kenya",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/KE.png"
+    },
+    {
+      "name": "以色列 IL Israel",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/IL.png"
+    },
+    {
+      "name": "沙特阿拉伯 SA Saudi Arabia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SA.png"
+    },
+    {
+      "name": "卡塔尔 QA Qatar",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/QA.png"
+    },
+    {
+      "name": "科威特 KW Kuwait",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/KW.png"
+    },
+    {
+      "name": "巴基斯坦 PK Pakistan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PK.png"
+    },
+    {
+      "name": "孟加拉国 BD Bangladesh",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BD.png"
+    },
+    {
+      "name": "斯里兰卡 LK Sri Lanka",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/LK.png"
+    },
+    {
+      "name": "尼泊尔 NP Nepal",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/NP.png"
+    },
+    {
+      "name": "柬埔寨 KH Cambodia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/KH.png"
+    },
+    {
+      "name": "老挝 LA Laos",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/LA.png"
+    },
+    {
+      "name": "缅甸 MM Myanmar",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MM.png"
+    },
+    {
+      "name": "文莱 BN Brunei Darussalam",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BN.png"
+    },
+    {
+      "name": "蒙古 MN Mongolia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MN.png"
+    },
+    {
+      "name": "哈萨克斯坦 KZ Kazakhstan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/KZ.png"
+    },
+    {
+      "name": "乌克兰 UA Ukraine",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/UA.png"
+    },
+    {
+      "name": "捷克 CZ Czech Republic",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CZ.png"
+    },
+    {
+      "name": "奥地利 AT Austria",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AT.png"
+    },
+    {
+      "name": "比利时 BE Belgium",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BE.png"
+    },
+    {
+      "name": "希腊 GR Greece",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GR.png"
+    },
+    {
+      "name": "匈牙利 HU Hungary",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/HU.png"
+    },
+    {
+      "name": "罗马尼亚 RO Romania",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/RO.png"
+    },
+    {
+      "name": "保加利亚 BG Bulgaria",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BG.png"
+    },
+    {
+      "name": "克罗地亚 HR Croatia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/HR.png"
+    },
+    {
+      "name": "斯洛伐克 SK Slovakia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SK.png"
+    },
+    {
+      "name": "斯洛文尼亚 SI Slovenia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SI.png"
+    },
+    {
+      "name": "立陶宛 LT Lithuania",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/LT.png"
+    },
+    {
+      "name": "拉脱维亚 LV Latvia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/LV.png"
+    },
+    {
+      "name": "爱沙尼亚 EE Estonia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/EE.png"
+    },
+    {
+      "name": "冰岛 IS Iceland",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/IS.png"
+    },
+    {
+      "name": "卢森堡 LU Luxembourg",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/LU.png"
+    },
+    {
+      "name": "马耳他 MT Malta",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MT.png"
+    },
+    {
+      "name": "塞浦路斯 CY Cyprus",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CY.png"
+    },
+    {
+      "name": "阿富汗 AF Afghanistan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AF.png"
+    },
+    {
+      "name": "奥兰群岛 AX Aland Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AX.png"
+    },
+    {
+      "name": "阿尔巴尼亚 AL Albania",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AL.png"
+    },
+    {
+      "name": "阿尔及利亚 DZ Algeria",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/DZ.png"
+    },
+    {
+      "name": "美属萨摩亚 AS American Samoa",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AS.png"
+    },
+    {
+      "name": "安道尔 AD Andorra",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AD.png"
+    },
+    {
+      "name": "安哥拉 AO Angola",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AO.png"
+    },
+    {
+      "name": "安圭拉 AI Anguilla",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AI.png"
+    },
+    {
+      "name": "南极洲 AQ Antarctica",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AQ.png"
+    },
+    {
+      "name": "安提瓜和巴布达 AG Antigua and Barbuda",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AG.png"
+    },
+    {
+      "name": "亚美尼亚 AM Armenia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AM.png"
+    },
+    {
+      "name": "阿鲁巴 AW Aruba",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AW.png"
+    },
+    {
+      "name": "阿森松岛 SH-AC Ascension Island",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SH-AC.png"
+    },
+    {
+      "name": "东盟 ASEAN Association of Southeast Asian Nations",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ASEAN.png"
+    },
+    {
+      "name": "阿塞拜疆 AZ Azerbaijan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/AZ.png"
+    },
+    {
+      "name": "巴哈马 BS Bahamas",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BS.png"
+    },
+    {
+      "name": "巴林 BH Bahrain",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BH.png"
+    },
+    {
+      "name": "巴巴多斯 BB Barbados",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BB.png"
+    },
+    {
+      "name": "巴斯克 ES-PV Basque Country",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ES-PV.png"
+    },
+    {
+      "name": "白俄罗斯 BY Belarus",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BY.png"
+    },
+    {
+      "name": "伯利兹 BZ Belize",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BZ.png"
+    },
+    {
+      "name": "贝宁 BJ Benin",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BJ.png"
+    },
+    {
+      "name": "百慕大 BM Bermuda",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BM.png"
+    },
+    {
+      "name": "不丹 BT Bhutan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BT.png"
+    },
+    {
+      "name": "玻利维亚 BO Bolivia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BO.png"
+    },
+    {
+      "name": "荷属加勒比区 BQ Bonaire, Sint Eustatius and Saba",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BQ.png"
+    },
+    {
+      "name": "波斯尼亚和黑塞哥维那 BA Bosnia and Herzegovina",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BA.png"
+    },
+    {
+      "name": "博茨瓦纳 BW Botswana",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BW.png"
+    },
+    {
+      "name": "布韦岛 BV Bouvet Island",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BV.png"
+    },
+    {
+      "name": "英属印度洋领地 IO British Indian Ocean Territory",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/IO.png"
+    },
+    {
+      "name": "布基纳法索 BF Burkina Faso",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BF.png"
+    },
+    {
+      "name": "布隆迪 BI Burundi",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BI.png"
+    },
+    {
+      "name": "佛得角 CV Cabo Verde",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CV.png"
+    },
+    {
+      "name": "喀麦隆 CM Cameroon",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CM.png"
+    },
+    {
+      "name": "加那利群岛 IC Canary Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/IC.png"
+    },
+    {
+      "name": "加泰罗尼亚 ES-CT Catalonia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ES-CT.png"
+    },
+    {
+      "name": "开曼群岛 KY Cayman Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/KY.png"
+    },
+    {
+      "name": "中非共和国 CF Central African Republic",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CF.png"
+    },
+    {
+      "name": "中欧自由贸易协定 CEFTA Central European Free Trade Agreement",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CEFTA.png"
+    },
+    {
+      "name": "乍得 TD Chad",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TD.png"
+    },
+    {
+      "name": "智利 CL Chile",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CL.png"
+    },
+    {
+      "name": "圣诞岛 CX Christmas Island",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CX.png"
+    },
+    {
+      "name": "克利珀顿岛 CP Clipperton Island",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CP.png"
+    },
+    {
+      "name": "科科斯（基林）群岛 CC Cocos (Keeling) Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CC.png"
+    },
+    {
+      "name": "哥伦比亚 CO Colombia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CO.png"
+    },
+    {
+      "name": "科摩罗 KM Comoros",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/KM.png"
+    },
+    {
+      "name": "库克群岛 CK Cook Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CK.png"
+    },
+    {
+      "name": "哥斯达黎加 CR Costa Rica",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CR.png"
+    },
+    {
+      "name": "科特迪瓦 CI Côte d'Ivoire",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CI.png"
+    },
+    {
+      "name": "古巴 CU Cuba",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CU.png"
+    },
+    {
+      "name": "库拉索 CW Curaçao",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CW.png"
+    },
+    {
+      "name": "刚果（金） CD Democratic Republic of the Congo",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CD.png"
+    },
+    {
+      "name": "迪戈加西亚 DG Diego Garcia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/DG.png"
+    },
+    {
+      "name": "吉布提 DJ Djibouti",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/DJ.png"
+    },
+    {
+      "name": "多米尼克 DM Dominica",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/DM.png"
+    },
+    {
+      "name": "多米尼加共和国 DO Dominican Republic",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/DO.png"
+    },
+    {
+      "name": "东非共同体 EAC East African Community",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/EAC.png"
+    },
+    {
+      "name": "厄瓜多尔 EC Ecuador",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/EC.png"
+    },
+    {
+      "name": "萨尔瓦多 SV El Salvador",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SV.png"
+    },
+    {
+      "name": "英格兰 GB-ENG England",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GB-ENG.png"
+    },
+    {
+      "name": "赤道几内亚 GQ Equatorial Guinea",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GQ.png"
+    },
+    {
+      "name": "厄立特里亚 ER Eritrea",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ER.png"
+    },
+    {
+      "name": "斯威士兰 SZ Eswatini",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SZ.png"
+    },
+    {
+      "name": "埃塞俄比亚 ET Ethiopia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ET.png"
+    },
+    {
+      "name": "欧盟 EU Europe",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/EU.png"
+    },
+    {
+      "name": "福克兰群岛 FK Falkland Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/FK.png"
+    },
+    {
+      "name": "法罗群岛 FO Faroe Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/FO.png"
+    },
+    {
+      "name": "密克罗尼西亚 FM Federated States of Micronesia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/FM.png"
+    },
+    {
+      "name": "斐济 FJ Fiji",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/FJ.png"
+    },
+    {
+      "name": "法属圭亚那 GF French Guiana",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GF.png"
+    },
+    {
+      "name": "法属波利尼西亚 PF French Polynesia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PF.png"
+    },
+    {
+      "name": "法属南部领地 TF French Southern Territories",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TF.png"
+    },
+    {
+      "name": "加蓬 GA Gabon",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GA.png"
+    },
+    {
+      "name": "加利西亚 ES-GA Galicia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ES-GA.png"
+    },
+    {
+      "name": "冈比亚 GM Gambia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GM.png"
+    },
+    {
+      "name": "格鲁吉亚 GE Georgia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GE.png"
+    },
+    {
+      "name": "加纳 GH Ghana",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GH.png"
+    },
+    {
+      "name": "直布罗陀 GI Gibraltar",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GI.png"
+    },
+    {
+      "name": "格陵兰 GL Greenland",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GL.png"
+    },
+    {
+      "name": "格林纳达 GD Grenada",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GD.png"
+    },
+    {
+      "name": "瓜德罗普 GP Guadeloupe",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GP.png"
+    },
+    {
+      "name": "关岛 GU Guam",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GU.png"
+    },
+    {
+      "name": "危地马拉 GT Guatemala",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GT.png"
+    },
+    {
+      "name": "根西岛 GG Guernsey",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GG.png"
+    },
+    {
+      "name": "几内亚 GN Guinea",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GN.png"
+    },
+    {
+      "name": "几内亚比绍 GW Guinea-Bissau",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GW.png"
+    },
+    {
+      "name": "圭亚那 GY Guyana",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GY.png"
+    },
+    {
+      "name": "海地 HT Haiti",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/HT.png"
+    },
+    {
+      "name": "赫德岛和麦克唐纳群岛 HM Heard Island and McDonald Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/HM.png"
+    },
+    {
+      "name": "梵蒂冈 VA Holy See",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/VA.png"
+    },
+    {
+      "name": "洪都拉斯 HN Honduras",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/HN.png"
+    },
+    {
+      "name": "伊朗 IR Iran",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/IR.png"
+    },
+    {
+      "name": "伊拉克 IQ Iraq",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/IQ.png"
+    },
+    {
+      "name": "马恩岛 IM Isle of Man",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/IM.png"
+    },
+    {
+      "name": "牙买加 JM Jamaica",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/JM.png"
+    },
+    {
+      "name": "泽西岛 JE Jersey",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/JE.png"
+    },
+    {
+      "name": "约旦 JO Jordan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/JO.png"
+    },
+    {
+      "name": "基里巴斯 KI Kiribati",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/KI.png"
+    },
+    {
+      "name": "科索沃 XK Kosovo",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/XK.png"
+    },
+    {
+      "name": "吉尔吉斯斯坦 KG Kyrgyzstan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/KG.png"
+    },
+    {
+      "name": "阿拉伯国家联盟 ARAB League of Arab States",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ARAB.png"
+    },
+    {
+      "name": "黎巴嫩 LB Lebanon",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/LB.png"
+    },
+    {
+      "name": "莱索托 LS Lesotho",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/LS.png"
+    },
+    {
+      "name": "利比里亚 LR Liberia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/LR.png"
+    },
+    {
+      "name": "利比亚 LY Libya",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/LY.png"
+    },
+    {
+      "name": "列支敦士登 LI Liechtenstein",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/LI.png"
+    },
+    {
+      "name": "马达加斯加 MG Madagascar",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MG.png"
+    },
+    {
+      "name": "马拉维 MW Malawi",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MW.png"
+    },
+    {
+      "name": "马尔代夫 MV Maldives",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MV.png"
+    },
+    {
+      "name": "马里 ML Mali",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ML.png"
+    },
+    {
+      "name": "马绍尔群岛 MH Marshall Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MH.png"
+    },
+    {
+      "name": "马提尼克 MQ Martinique",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MQ.png"
+    },
+    {
+      "name": "毛里塔尼亚 MR Mauritania",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MR.png"
+    },
+    {
+      "name": "毛里求斯 MU Mauritius",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MU.png"
+    },
+    {
+      "name": "马约特 YT Mayotte",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/YT.png"
+    },
+    {
+      "name": "摩尔多瓦 MD Moldova",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MD.png"
+    },
+    {
+      "name": "摩纳哥 MC Monaco",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MC.png"
+    },
+    {
+      "name": "黑山 ME Montenegro",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ME.png"
+    },
+    {
+      "name": "蒙特塞拉特 MS Montserrat",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MS.png"
+    },
+    {
+      "name": "摩洛哥 MA Morocco",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MA.png"
+    },
+    {
+      "name": "莫桑比克 MZ Mozambique",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MZ.png"
+    },
+    {
+      "name": "纳米比亚 NA Namibia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/NA.png"
+    },
+    {
+      "name": "瑙鲁 NR Nauru",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/NR.png"
+    },
+    {
+      "name": "新喀里多尼亚 NC New Caledonia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/NC.png"
+    },
+    {
+      "name": "尼加拉瓜 NI Nicaragua",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/NI.png"
+    },
+    {
+      "name": "尼日尔 NE Niger",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/NE.png"
+    },
+    {
+      "name": "纽埃 NU Niue",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/NU.png"
+    },
+    {
+      "name": "诺福克岛 NF Norfolk Island",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/NF.png"
+    },
+    {
+      "name": "朝鲜 KP North Korea",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/KP.png"
+    },
+    {
+      "name": "北马其顿 MK North Macedonia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MK.png"
+    },
+    {
+      "name": "北爱尔兰 GB-NIR Northern Ireland",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GB-NIR.png"
+    },
+    {
+      "name": "北马里亚纳群岛 MP Northern Mariana Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MP.png"
+    },
+    {
+      "name": "阿曼 OM Oman",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/OM.png"
+    },
+    {
+      "name": "太平洋共同体 PC Pacific Community",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PC.png"
+    },
+    {
+      "name": "帕劳 PW Palau",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PW.png"
+    },
+    {
+      "name": "巴拿马 PA Panama",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PA.png"
+    },
+    {
+      "name": "巴布亚新几内亚 PG Papua New Guinea",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PG.png"
+    },
+    {
+      "name": "巴拉圭 PY Paraguay",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PY.png"
+    },
+    {
+      "name": "秘鲁 PE Peru",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PE.png"
+    },
+    {
+      "name": "皮特凯恩群岛 PN Pitcairn",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PN.png"
+    },
+    {
+      "name": "波多黎各 PR Puerto Rico",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PR.png"
+    },
+    {
+      "name": "刚果（布） CG Republic of the Congo",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/CG.png"
+    },
+    {
+      "name": "留尼汪 RE Réunion",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/RE.png"
+    },
+    {
+      "name": "卢旺达 RW Rwanda",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/RW.png"
+    },
+    {
+      "name": "圣巴泰勒米 BL Saint Barthélemy",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/BL.png"
+    },
+    {
+      "name": "圣赫勒拿 SH-HL Saint Helena",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SH-HL.png"
+    },
+    {
+      "name": "圣赫勒拿 SH Saint Helena, Ascension and Tristan da Cunha",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SH.png"
+    },
+    {
+      "name": "圣基茨和尼维斯 KN Saint Kitts and Nevis",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/KN.png"
+    },
+    {
+      "name": "圣卢西亚 LC Saint Lucia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/LC.png"
+    },
+    {
+      "name": "法属圣马丁 MF Saint Martin",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/MF.png"
+    },
+    {
+      "name": "圣皮埃尔和密克隆群岛 PM Saint Pierre and Miquelon",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PM.png"
+    },
+    {
+      "name": "圣文森特和格林纳丁斯 VC Saint Vincent and the Grenadines",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/VC.png"
+    },
+    {
+      "name": "萨摩亚 WS Samoa",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/WS.png"
+    },
+    {
+      "name": "圣马力诺 SM San Marino",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SM.png"
+    },
+    {
+      "name": "圣多美和普林西比 ST Sao Tome and Principe",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ST.png"
+    },
+    {
+      "name": "苏格兰 GB-SCT Scotland",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GB-SCT.png"
+    },
+    {
+      "name": "塞内加尔 SN Senegal",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SN.png"
+    },
+    {
+      "name": "塞尔维亚 RS Serbia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/RS.png"
+    },
+    {
+      "name": "塞舌尔 SC Seychelles",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SC.png"
+    },
+    {
+      "name": "塞拉利昂 SL Sierra Leone",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SL.png"
+    },
+    {
+      "name": "荷属圣马丁 SX Sint Maarten",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SX.png"
+    },
+    {
+      "name": "所罗门群岛 SB Solomon Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SB.png"
+    },
+    {
+      "name": "索马里 SO Somalia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SO.png"
+    },
+    {
+      "name": "南乔治亚和南桑威奇群岛 GS South Georgia and the South Sandwich Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GS.png"
+    },
+    {
+      "name": "南苏丹 SS South Sudan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SS.png"
+    },
+    {
+      "name": "巴勒斯坦 PS State of Palestine",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/PS.png"
+    },
+    {
+      "name": "苏丹 SD Sudan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SD.png"
+    },
+    {
+      "name": "苏里南 SR Suriname",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SR.png"
+    },
+    {
+      "name": "斯瓦尔巴和扬马延 SJ Svalbard and Jan Mayen",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SJ.png"
+    },
+    {
+      "name": "叙利亚 SY Syria",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SY.png"
+    },
+    {
+      "name": "塔吉克斯坦 TJ Tajikistan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TJ.png"
+    },
+    {
+      "name": "坦桑尼亚 TZ Tanzania",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TZ.png"
+    },
+    {
+      "name": "东帝汶 TL Timor-Leste",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TL.png"
+    },
+    {
+      "name": "多哥 TG Togo",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TG.png"
+    },
+    {
+      "name": "托克劳 TK Tokelau",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TK.png"
+    },
+    {
+      "name": "汤加 TO Tonga",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TO.png"
+    },
+    {
+      "name": "特立尼达和多巴哥 TT Trinidad and Tobago",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TT.png"
+    },
+    {
+      "name": "特里斯坦-达库尼亚 SH-TA Tristan da Cunha",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/SH-TA.png"
+    },
+    {
+      "name": "突尼斯 TN Tunisia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TN.png"
+    },
+    {
+      "name": "土库曼斯坦 TM Turkmenistan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TM.png"
+    },
+    {
+      "name": "特克斯和凯科斯群岛 TC Turks and Caicos Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TC.png"
+    },
+    {
+      "name": "图瓦卢 TV Tuvalu",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/TV.png"
+    },
+    {
+      "name": "乌干达 UG Uganda",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/UG.png"
+    },
+    {
+      "name": "联合国 UN United Nations",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/UN.png"
+    },
+    {
+      "name": "美国本土外小岛屿 UM United States Minor Outlying Islands",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/UM.png"
+    },
+    {
+      "name": "未知 XX Unknown",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/XX.png"
+    },
+    {
+      "name": "乌拉圭 UY Uruguay",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/UY.png"
+    },
+    {
+      "name": "乌兹别克斯坦 UZ Uzbekistan",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/UZ.png"
+    },
+    {
+      "name": "瓦努阿图 VU Vanuatu",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/VU.png"
+    },
+    {
+      "name": "委内瑞拉 VE Venezuela",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/VE.png"
+    },
+    {
+      "name": "英属维尔京群岛 VG Virgin Islands (British)",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/VG.png"
+    },
+    {
+      "name": "美属维尔京群岛 VI Virgin Islands (U.S.)",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/VI.png"
+    },
+    {
+      "name": "威尔士 GB-WLS Wales",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/GB-WLS.png"
+    },
+    {
+      "name": "瓦利斯和富图纳 WF Wallis and Futuna",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/WF.png"
+    },
+    {
+      "name": "西撒哈拉 EH Western Sahara",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/EH.png"
+    },
+    {
+      "name": "也门 YE Yemen",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/YE.png"
+    },
+    {
+      "name": "赞比亚 ZM Zambia",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ZM.png"
+    },
+    {
+      "name": "津巴布韦 ZW Zimbabwe",
+      "url": "https://raw.githubusercontent.com/myzhongqiang/loon-flag-icons/main/flags/ZW.png"
+    }
+  ]
+}
