@@ -30,12 +30,17 @@ function isSimpleRect(d) {
   const cmds = s.match(/[MmHhVvLlZz]/g) || [];
   return cmds.length <= 8;
 }
-const keepWhite = new Set(['us','cl','cu','pr','lr']); // white emblem on dark navy canton/field
-const darkGroup = new Set(['tw','pk','kh','bt']); // <g fill="#fff"> emblems -> dark, like reference
+// Only these flags get the reference style (white emblem -> dark navy on a
+// saturated field, e.g. HK flower, MO lotus, SG/TR crescent, AU stars).
+// Every other flag keeps its original colours: structural white (crosses,
+// discs, serrated bands, Union Jack cantons, coats of arms) must stay white.
+const darkEmblem = new Set(['au','az','bt','fm','gb','hk','hm','jo','kh','km','mo','nz','pk','sa','sg','so','tg','tm','tr','tw','un']);
+const darkGroup = new Set(['tw','pk','kh','bt']); // <g fill="#fff"> emblems -> dark
+const darkCircle = new Set(['tw','az']); // white disc/crescent -> dark
 function recolorWhiteEmblems(svg, code) {
-  if (keepWhite.has(code)) return svg;
+  if (!darkEmblem.has(code)) return svg;
   if (darkGroup.has(code)) svg = svg.replace(/<g fill="#(?:fff|FFF)"/g, `<g fill="${DARK}"`);
-  if (code === 'tw') svg = svg.replace(/(<circle[^>]*fill=")#(?:fff|FFF)(")/g, `$1${DARK}$2`);
+  if (darkCircle.has(code)) svg = svg.replace(/(<circle[^>]*fill=")#(?:fff|FFF)(")/g, `$1${DARK}$2`);
   return svg.replace(/<path\b[^>]*>/g, (tag) => {
     if (!/fill="#(?:fff|FFF|ffffff|FFFFFF)"/.test(tag)) return tag;
     const d = (tag.match(/\bd="([^"]*)"/) || [])[1] || '';
@@ -43,10 +48,48 @@ function recolorWhiteEmblems(svg, code) {
     return tag.replace(/fill="#(?:fff|FFF|ffffff|FFFFFF)"/, `fill="${DARK}"`);
   });
 }
+function starPath(cx, cy, r, fill) {
+  const pts = [];
+  for (let i = 0; i < 10; i++) {
+    const rad = i % 2 ? r * 0.382 : r;
+    const a = -Math.PI / 2 + i * Math.PI / 5;
+    pts.push(`${(cx + rad * Math.cos(a)).toFixed(1)} ${(cy + rad * Math.sin(a)).toFixed(1)}`);
+  }
+  return `<path fill="${fill}" d="M${pts.join('L')}z"/>`;
+}
+// resvg does not render SVG markers, so the US/UM canton stars (drawn with
+// marker-mid upstream) are expanded into explicit star paths.
+function expandUsStars(svg) {
+  svg = svg.replace(/<marker[\s\S]*?<\/marker>/, '');
+  svg = svg.replace(/<path[^>]*marker-mid[^>]*>/, '');
+  const rowsY = [11, 39, 66, 94, 121, 149, 177, 205, 232];
+  let stars = '';
+  rowsY.forEach((y, row) => {
+    const xs = row % 2 ? [51, 116, 181, 246, 311] : [18, 83, 148, 213, 278, 344];
+    for (const x of xs) stars += starPath(x + 15, y + 14.3, 15, '#fff');
+  });
+  return svg + stars;
+}
+// resvg drops Tajikistan's seven stars (huge coordinates scaled by 0.00005
+// inside <use>), so they are redrawn explicitly above the crown.
+function addTjStars(svg) {
+  const offsets = [[0,-140],[-70,-121.2],[-121.2,-70],[-140,0],[70,-121.2],[121.2,-70],[140,0]];
+  let stars = '';
+  for (const [dx, dy] of offsets) {
+    const cx = -256 + 0.73143 * (700 + dx);
+    const cy = 0.73143 * (380 + dy);
+    stars += starPath(cx, cy, 18.8, '#f8c300');
+  }
+  return svg + stars;
+}
 function styledSvg(code) {
   let svg = fs.readFileSync(path.join(srcDir, code + '.svg'), 'utf8');
+  const rootFill = (svg.match(/<svg[^>]*\bfill="([^"]*)"/) || [])[1];
   let inner = svg.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
+  if (rootFill) inner = `<g fill="${rootFill}">${inner}</g>`; // e.g. MN soyombo gold
   inner = recolorWhiteEmblems(inner, code);
+  if (code === 'us' || code === 'um') inner = expandUsStars(inner);
+  if (code === 'tj') inner = addTjStars(inner);
   return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512">
 <defs>
 <clipPath id="zz-clip"><rect width="512" height="512" rx="115"/></clipPath>
